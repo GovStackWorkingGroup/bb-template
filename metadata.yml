@@ -6,6 +6,13 @@ url: https://specs.govstack.global/<name>/
 repository: https://github.com/govStackWorkingGroup/bb-<name>
 urn: govstack:spec:<type>:<name>
 owner_group: govstack:team:editorial-committee
+# Capabilities: the outcomes the Building Block makes possible, named in
+# introduction/purpose.md. Each functionality file under modules/ lists the ids it realises.
+# See the Specification Framework, chapter "Functionalities and Extensions", section "Capabilities".
+capabilities:
+  - id: <capability-id> # unique in this specification, never reused
+    title: <Capability name> # a noun phrase, as in the Purpose
+    description: <The outcome, in one sentence, from the point of view of the beneficiary>
 versions:
   - version: 1.0
     url_suffix: /bb-<name>/1.0

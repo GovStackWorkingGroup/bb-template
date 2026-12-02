@@ -1,12 +1,18 @@
 ---
 toc:
   introduction:
-    - overview.md
+    - purpose.md
     - scope.md
-    - references.yml
+    - technical_overview.md
     - terminology.yml
-  requirements:
-    - functionality-name.md
+    - references.md
+  modules:
+    - core:
+        - introduction.md
+        - functionalities/functionality-name.md
+    - extensions/extension-name:
+        - introduction.md
+        - functionalities/extension-functionality-name.md
   resources:
     - api/
     - test/
