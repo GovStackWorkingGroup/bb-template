@@ -6,8 +6,13 @@ toc:
     - technical_overview.md
     - terminology.yml
     - references.md
-  requirements:
-    - functionality-name.md
+  modules:
+    - core:
+        - introduction.md
+        - functionalities/functionality-name.md
+    - extensions/extension-name:
+        - introduction.md
+        - functionalities/extension-functionality-name.md
   resources:
     - api/
     - test/

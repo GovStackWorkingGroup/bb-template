@@ -3,8 +3,8 @@ title: functionality name
 description: |
    <description from the business PoV>
 realises: [] # ids of capabilities declared in metadata.yml. At least one
-conformance: CORE # Options: [CORE, EXTENSION]. CORE: every conformant solution meets it. EXTENSION: only solutions that claim its extension
-extension: # id of an extension declared in metadata.yml. Only when conformance is EXTENSION
+conformance: CORE # Options: [CORE, EXTENSION]. CORE: every conformant solution meets it, and the file sits in modules/core/functionalities/. EXTENSION: only solutions that claim its extension, and the file sits in modules/extensions/<id>/functionalities/
+extension: # id of the extension, as declared in modules/extensions/<id>/introduction.md. Only when conformance is EXTENSION. Must agree with the folder this file sits in, or the specification fails to compile
 requirements:
   - id: '1'
     status: DRAFT # [DRAFT, WITHDRAWN, CANDIDATE, ACCEPTED, PUBLISHED, DEPRECATED]

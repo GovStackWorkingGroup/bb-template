@@ -24,7 +24,7 @@ The <Building Block name> is assessed as a black box, through its interfaces. <W
 
 It is applicable to any software solution claiming conformance to `<govstack:spec:bb:identifier>`.
 
-<!-- If the specification has no extensions, delete the paragraph and list below. Otherwise list each extension declared in metadata.yml, with what it adds and the extensions it requires. -->
+<!-- If the specification has no extensions, delete the paragraph and list below. Otherwise list each extension, one per folder under modules/extensions/, with what it adds and the extensions it requires, as declared in its introduction.md. -->
 
 A conformant solution meets the core of this document. It may also claim one or more of these extensions, and meets every requirement of each extension it claims:
 
@@ -80,8 +80,9 @@ Checks before publication (purpose.md, scope.md and technical_overview.md togeth
 - [ ] A capability realised only by extension functionalities is said to be so in the Purpose
 - [ ] The scope states what the Building Block is and where its boundary sits
 - [ ] The Market assessment says what was surveyed and why it led to the functionalities listed
-- [ ] Every functionality in the Technical Overview has a file in requirements/, with the same name
-- [ ] The Conformance column of every functionality matches the conformance and extension fields of its file, and the extensions listed match those declared in metadata.yml
+- [ ] Every functionality in the Technical Overview has a file in a functionalities/ folder under modules/, with the same name
+- [ ] The Conformance column of every functionality matches the conformance and extension fields of its file and the folder it sits in, and the extensions listed are the folders under modules/extensions/
+- [ ] The core and every extension have an introduction.md, consistent with what the Technical Overview says about them
 - [ ] A solution that meets only the core is a useful instance of the Building Block, and the Technical Overview says why
 - [ ] Every extension has at least one REQUIRED requirement, and appears in the conformance statement and in "Covered"
 - [ ] When the actor and interface tables are present, every actor in the functionality map appears in the actor table, and every arrow crossing the boundary appears in the interface table

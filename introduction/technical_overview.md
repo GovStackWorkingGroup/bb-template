@@ -30,12 +30,12 @@ It examined <standards and protocols>, which <what each contributed>.
 
 ## Functionalities
 
-<!-- One row per functionality. Each has its own file in requirements/, and the name here matches that file's title exactly. Realises names the capabilities from Value in purpose.md that the functionality realises, by title, and matches the realises field of the file. Description repeats the description field of the file. Conformance is "Core", or "<Extension> extension", and matches the conformance and extension fields of the file. See the Specification Framework, chapter "Functionalities and Extensions". -->
+<!-- One row per functionality. Each has its own file in the functionalities/ folder of its module under modules/, and the name here matches that file's title exactly. Realises names the capabilities from Value in purpose.md that the functionality realises, by title, and matches the realises field of the file. Description repeats the description field of the file. Conformance is "Core", or "<Extension> extension", and matches the conformance and extension fields of the file and the folder it sits in. See the Specification Framework, chapter "Functionalities and Extensions". -->
 
 | Functionality | Realises | Conformance | Description | Requirements |
 |---|---|---|---|---|
-| <Functionality name> | <Capability> | Core | <One sentence> | `requirements/<functionality-name>.md` |
-| <Functionality name> | <Capability>, <Capability> | <Extension> extension | <One sentence> | `requirements/<functionality-name>.md` |
+| <Functionality name> | <Capability> | Core | <One sentence> | `modules/core/functionalities/<functionality-name>.md` |
+| <Functionality name> | <Capability>, <Capability> | <Extension> extension | <One sentence> | `modules/extensions/<extension-id>/functionalities/<functionality-name>.md` |
 
 <!-- Explain how the functionalities divide the capabilities. Where several functionalities realise one capability, say how they divide it, and when some of them are in an extension, what a solution claiming it provides beyond the core. Why these functionalities were chosen is already in the Market assessment; do not repeat it here. -->
 
@@ -46,9 +46,10 @@ It examined <standards and protocols>, which <what each contributed>.
 <!--
 If the specification has no extensions, replace this section with one sentence: "Every functionality is part of the core." and delete the table.
 
-Otherwise:
+Otherwise, this section summarises the modules for readers of the overview. Each module also opens with its own introduction.md, in modules/core/ and modules/extensions/<id>/; keep the two consistent.
+
 - Explain the core first, and why it stands alone: what a solution that meets only the core can do, and why that makes it an instance of the Building Block
-- One row per extension, matching the extensions declared in metadata.yml, with the same titles
+- One row per folder under modules/extensions/, with the title declared in its introduction.md. Adds, Role served and Requires repeat its description, role and requires
 - Adds: what a solution claiming the extension can do that the core alone cannot. Write it for a buyer deciding whether to require it
 - Role served: the role the Building Block performs through the extension, and the Domain Reference Architecture that describes it. Leave empty if none
 - Requires: other extensions a solution must also claim
