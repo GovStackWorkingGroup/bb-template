@@ -21,6 +21,7 @@ requirements:
     test: 
 ---
 
-<!-- Here goes the description and rendering of the functionality that goes into the technical sections -->
-# Workflows
-# Data structure
+<!-- Here goes the description and rendering of the functionality that goes into the technical sections. The front-matter title is the only top-level heading: sections use ##, and sub-sections, such as a component within the functionality, use ### -->
+## Workflows
+
+## Data structure
