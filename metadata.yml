@@ -16,6 +16,6 @@ capabilities:
 versions:
   - version: 1.0
     url_suffix: /bb-<name>/1.0
-    release_date: 2024-06-01
+    release_date: YYYY-MM-DD
     latest: true
     short_description: <one sentence description of the version>
