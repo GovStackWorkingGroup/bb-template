@@ -40,4 +40,4 @@ Replace every <placeholder> and delete every comment before publication. Do not 
 
 | Functionality | Realises | Description |
 |---|---|---|
-| [<Functionality name>](functionalities/extension-functionality-name.md) | <Capability>, <Capability> | <One sentence> |
+| [\<Functionality name>](functionalities/extension-functionality-name.md) | \<Capability>, \<Capability> | \<One sentence> |

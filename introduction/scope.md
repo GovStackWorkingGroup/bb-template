@@ -66,7 +66,7 @@ Include an item only if a competent reader could plausibly have looked for it he
 
 | Excluded | Owned by |
 |---|---|
-| <Excluded item> | <`govstack:...` \| The adopting government \| ...> |
+| \<Excluded item> | \<`govstack:...` \| The adopting government \| ...> |
 
 ## Ownership
 

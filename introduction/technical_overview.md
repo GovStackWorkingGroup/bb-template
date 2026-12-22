@@ -34,8 +34,8 @@ It examined <standards and protocols>, which <what each contributed>.
 
 | Functionality | Conformance | Description | Requirements |
 |---|---|---|---|
-| <Functionality name> | Core | <One sentence> | `modules/core/functionalities/<functionality-name>.md` |
-| <Functionality name> | <Extension> extension | <One sentence> | `modules/extensions/<extension-id>/functionalities/<functionality-name>.md` |
+| \<Functionality name> | Core | \<One sentence> | `modules/core/functionalities/<functionality-name>.md` |
+| \<Functionality name> | \<Extension> extension | \<One sentence> | `modules/extensions/<extension-id>/functionalities/<functionality-name>.md` |
 
 ### Core and extensions
 
@@ -57,7 +57,7 @@ The core is <what a solution that meets only the core can do, and why that is en
 
 | Extension | Adds | Functionalities | Role served | Requires |
 |---|---|---|---|---|
-| <Extension> | <What a solution claiming it can do that the core alone cannot> | <Functionality name> | <role>, towards <role>, in `<govstack:ra:identifier>` | <Extension, or empty> |
+| \<Extension> | \<What a solution claiming it can do that the core alone cannot> | \<Functionality name> | \<role>, towards \<role>, in `<govstack:ra:identifier>` | \<Extension, or empty> |
 
 <Why each extension is not core, and which combinations buyers are expected to ask for.>
 
@@ -65,7 +65,7 @@ The core is <what a solution that meets only the core can do, and why that is en
 
 | Functionality | Choice | Options | Met through an extension |
 |---|---|---|---|
-| <Functionality name> | <What is chosen>, at least <min> | `<option-key>`, `<option-key>` | `<option-key>`: <Extension>, or empty |
+| \<Functionality name> | \<What is chosen>, at least \<min> | `<option-key>`, `<option-key>` | `<option-key>`: \<Extension>, or empty |
 
 <!-- Functionality map: functionalities inside the boundary, actors outside it, and how each actor reaches each functionality. Draw each extension as a group inside the boundary; without extensions, drop the groups. A functionality no actor reaches, directly or through another functionality, is probably an internal mechanism. -->
 
@@ -100,10 +100,10 @@ One row per capability declared in metadata.yml, with the same title, and one co
 Where a capability spans several modules, say below the table what a software solution that claims the extension provides beyond the core. Name the capabilities that only extensions provide; the Purpose must say so too.
 -->
 
-| Capability | Core | <Extension> extension |
+| Capability | Core | \<Extension> extension |
 |---|---|---|
-| <Capability> | <Functionality name>, <Functionality name> | |
-| <Capability> | <Functionality name> | <Functionality name> |
+| \<Capability> | \<Functionality name>, \<Functionality name> | |
+| \<Capability> | \<Functionality name> | \<Functionality name> |
 
 <What a software solution that claims an extension adds to a capability the core also realises, if any.> <Which capabilities only an extension provides, if any.>
 
@@ -123,7 +123,7 @@ List every actor the Building Block interacts with: people, organisations, other
 
 | Actor | Kind | Boundary | Reaches the Building Block through | Specified where |
 |---|---|---|---|---|
-| <Actor> | <Person \| Organisation \| System \| Building Block> | <Inside \| Outside> | <Functionality name> | <`govstack:...` \| external standard \| Not specified> |
+| \<Actor> | \<Person \| Organisation \| System \| Building Block> | \<Inside \| Outside> | \<Functionality name> | \<`govstack:...` \| external standard \| Not specified> |
 
 ## Interfaces (optional)
 
@@ -142,4 +142,4 @@ List every interface that crosses the boundary of the Building Block.
 
 | Interface | Counterpart | Direction | Functionality | Type | Contract defined in |
 |---|---|---|---|---|---|
-| <Interface name> | <Actor> | <Inbound \| Outbound \| both, described> | <Functionality name> | <Type> | <This specification, `resources/api/...` \| `govstack:...` \| external standard> |
+| \<Interface name> | \<Actor> | \<Inbound \| Outbound \| both, described> | \<Functionality name> | \<Type> | \<This specification, `resources/api/...` \| `govstack:...` \| external standard> |

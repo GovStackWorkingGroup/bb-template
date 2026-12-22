@@ -26,4 +26,4 @@ The core is <what a solution that meets only the core can do>. <Why that is enou
 
 | Functionality | Realises | Description |
 |---|---|---|
-| [<Functionality name>](functionalities/functionality-name.md) | <Capability>, <Capability> | <One sentence> |
+| [\<Functionality name>](functionalities/functionality-name.md) | \<Capability>, \<Capability> | \<One sentence> |
