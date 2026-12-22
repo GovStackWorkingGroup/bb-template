@@ -9,10 +9,10 @@ requirements:
   - id: # assigned when the requirement is ACCEPTED: the next free number, never reused. Empty while DRAFT or CANDIDATE
     status: DRAFT # [DRAFT, WITHDRAWN, CANDIDATE, ACCEPTED, PUBLISHED, DEPRECATED]
     level: RECOMMENDED # [RECOMMENDED, REQUIRED]. OPTION only for an option, under options
-    observability: # [OBSERVABLE, AUDITABLE]
+    observability: # [OBSERVABLE, AUDITABLE]. OBSERVABLE when left empty. For AUDITABLE, list in documentation the evidence a vendor produces
     mutability: # [IMMUTABLE, EXTENSIBLE, REPLACEABLE, INAPPLICABLE]
-    interaction: # [SERVICE_API, CONSUMED_API, PROTOCOL, EVENT, USER_INTERFACE, DEVICE, FILE, INTERNAL]. Where the requirement is exercised: across which boundary, or at none
-    contract: # where the contract is defined, when it is defined elsewhere. Required for CONSUMED_API, PROTOCOL, DEVICE and FILE when not defined in this specification
+    interaction: # optional: fill it in when it is known and useful, for example to write test cases. Leave it empty rather than guess. [SERVICE_API, CONSUMED_API, PROTOCOL, EVENT, USER_INTERFACE, DEVICE, FILE, INTERNAL]. Where the requirement is exercised: across which boundary, or at none
+    contract: # where the contract is defined, when it is defined elsewhere. With interaction CONSUMED_API, PROTOCOL, DEVICE or FILE, required when not defined in this specification
     statement: <The requirement statement is a single sentence that describes the requirement in a clear and concise manner.>
     documentation: >
       This is the text description of the requirement and can span multiple
@@ -27,14 +27,14 @@ requirements:
     mutability: EXTENSIBLE # an extending specification can narrow the choice only when it is EXTENSIBLE
     statement: <The choice, and how many options a software solution meets, in a single sentence.>
     select:
-      min: 1 # how many options a software solution meets, from 1 to the number of options. In the core, at least this many options have no extension
+      min: 1 # how many options a software solution meets, from 1 to the number of options. In the core, every option may have an extension: a software solution then claims at least this many of them
     options: # at least two
       - id: # assigned when the option is ACCEPTED: the id of the variation point, a full stop and the option's own number, such as '30.1'. Never reused
         key: <option-key> # only when the option is named elsewhere, such as in a conformance declaration. Lowercase, unique across options and extensions, never changed once published
         status: DRAFT # its own, as for a requirement. Only PUBLISHED options count towards min
         level: OPTION
         observability: # [OBSERVABLE, AUDITABLE]
-        interaction: # as above
+        interaction: # optional, as above
         statement: <What the software solution does when it meets this option, in a single sentence.>
         api_operation_id:
         test:
@@ -43,8 +43,8 @@ requirements:
         status: DRAFT
         level: OPTION
         observability: # [OBSERVABLE, AUDITABLE]
-        extension: # id of an extension, only when the option is met by claiming it. Then delete interaction, api_operation_id and test
-        interaction:
+        extension: # id of an extension, only when the option is met by claiming it. Use one when the option brings requirements of its own, and write them in the extension. Then delete interaction, api_operation_id and test
+        interaction: # optional
         statement: <What the software solution does when it meets this option, in a single sentence.>
         api_operation_id:
         test:
