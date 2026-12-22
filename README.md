@@ -74,6 +74,10 @@ The core has no id and no status.
 
 To use the example extension, rename `extension-name` to the id of your extension, in the folder, the `id` field, the `extension` field of its functionality files and `toc.yml`. If the specification has no extensions, delete `modules/extensions/` and its entries in `toc.yml`.
 
+## Options
+
+When every software solution must do something but may choose how, write a variation point: a requirement with `select.min` and at least two `options`, each of level `OPTION`. `modules/core/functionalities/functionality-name.md` shows one; delete it if the functionality offers no choice. An option can also be met by claiming an extension, as long as at least `min` options of a core variation point need none. See *Options* in the chapter *Requirements* of the Specification Framework.
+
 ## Compiling
 
 `.github/workflows/compile.yml` runs the GovStack compiler on every pull request and on every published release. On a pull request it only checks; on a release it also renders the book and records the release. See *Compiling Publications* in the GovStack Process.

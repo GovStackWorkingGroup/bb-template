@@ -8,7 +8,7 @@ extension: # id of the extension, as declared in modules/extensions/<id>/introdu
 requirements:
   - id: # assigned when the requirement is ACCEPTED: the next free number, never reused. Empty while DRAFT or CANDIDATE
     status: DRAFT # [DRAFT, WITHDRAWN, CANDIDATE, ACCEPTED, PUBLISHED, DEPRECATED]
-    level: RECOMMENDED # [RECOMMENDED, REQUIRED]
+    level: RECOMMENDED # [RECOMMENDED, REQUIRED]. OPTION only for an option, under options
     observability: # [OBSERVABLE, AUDITABLE]
     mutability: # [IMMUTABLE, EXTENSIBLE, REPLACEABLE, INAPPLICABLE]
     interaction: # [SERVICE_API, CONSUMED_API, PROTOCOL, EVENT, USER_INTERFACE, DEVICE, FILE, INTERNAL]. Where the requirement is exercised: across which boundary, or at none
@@ -19,6 +19,35 @@ requirements:
       lines and even contain *markdown* _formatting_.
     api_operation_id: # operation in resources/api/. Required when interaction is SERVICE_API
     test: 
+  # A variation point: a requirement a software solution meets by meeting at least select.min of its options. It has no interaction, api_operation_id or test. Delete it if the functionality offers no choice. See the Specification Framework, chapter "Requirements", section "Options"
+  - id: # as above
+    status: DRAFT
+    level: REQUIRED # [RECOMMENDED, REQUIRED]
+    observability: # [OBSERVABLE, AUDITABLE]
+    mutability: EXTENSIBLE # an extending specification can narrow the choice only when it is EXTENSIBLE
+    statement: <The choice, and how many options a software solution meets, in a single sentence.>
+    select:
+      min: 1 # how many options a software solution meets, from 1 to the number of options. In the core, at least this many options have no extension
+    options: # at least two
+      - id: # assigned when the option is ACCEPTED: the id of the variation point, a full stop and the option's own number, such as '30.1'. Never reused
+        key: <option-key> # only when the option is named elsewhere, such as in a conformance declaration. Lowercase, unique across options and extensions, never changed once published
+        status: DRAFT # its own, as for a requirement. Only PUBLISHED options count towards min
+        level: OPTION
+        observability: # [OBSERVABLE, AUDITABLE]
+        interaction: # as above
+        statement: <What the software solution does when it meets this option, in a single sentence.>
+        api_operation_id:
+        test:
+      - id:
+        key: <another-option-key>
+        status: DRAFT
+        level: OPTION
+        observability: # [OBSERVABLE, AUDITABLE]
+        extension: # id of an extension, only when the option is met by claiming it. Then delete interaction, api_operation_id and test
+        interaction:
+        statement: <What the software solution does when it meets this option, in a single sentence.>
+        api_operation_id:
+        test:
 ---
 
 <!-- Here goes the description and rendering of the functionality that goes into the technical sections. The front-matter title is the only top-level heading: sections use ##, and sub-sections, such as a component within the functionality, use ### -->

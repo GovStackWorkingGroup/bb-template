@@ -30,16 +30,12 @@ It examined <standards and protocols>, which <what each contributed>.
 
 ## Functionalities
 
-<!-- One row per functionality. Each has its own file in the functionalities/ folder of its module under modules/, and the name here matches that file's title exactly. Realises names the capabilities from Value in purpose.md that the functionality realises, by title, and matches the realises field of the file. Description repeats the description field of the file. Conformance is "Core", or "<Extension> extension", and matches the conformance and extension fields of the file and the folder it sits in. See the Specification Framework, chapter "Functionalities and Extensions". -->
+<!-- One row per functionality. Each has its own file in the functionalities/ folder of its module under modules/, and the name here matches that file's title exactly. The capabilities each functionality realises are in the introduction of its module, and in "How the core and extensions divide the capabilities" below. Description repeats the description field of the file. Conformance is "Core", or "<Extension> extension", and matches the conformance and extension fields of the file and the folder it sits in. See the Specification Framework, chapter "Functionalities and Extensions". -->
 
-| Functionality | Realises | Conformance | Description | Requirements |
-|---|---|---|---|---|
-| <Functionality name> | <Capability> | Core | <One sentence> | `modules/core/functionalities/<functionality-name>.md` |
-| <Functionality name> | <Capability>, <Capability> | <Extension> extension | <One sentence> | `modules/extensions/<extension-id>/functionalities/<functionality-name>.md` |
-
-<!-- Explain how the functionalities divide the capabilities. Where several functionalities realise one capability, say how they divide it, and when some of them are in an extension, what a solution claiming it provides beyond the core. Why these functionalities were chosen is already in the Market assessment; do not repeat it here. -->
-
-<Capability> is realised by <Functionality name> and <Functionality name>, which <how they divide it>. <What a solution claiming an extension adds to the capability, if any.>
+| Functionality | Conformance | Description | Requirements |
+|---|---|---|---|
+| \<Functionality name> | Core | \<One sentence> | `modules/core/functionalities/<functionality-name>.md` |
+| \<Functionality name> | \<Extension> extension | \<One sentence> | `modules/extensions/<extension-id>/functionalities/<functionality-name>.md` |
 
 ### Core and extensions
 
@@ -61,9 +57,15 @@ The core is <what a solution that meets only the core can do, and why that is en
 
 | Extension | Adds | Functionalities | Role served | Requires |
 |---|---|---|---|---|
-| <Extension> | <What a solution claiming it can do that the core alone cannot> | <Functionality name> | <role>, towards <role>, in `<govstack:ra:identifier>` | <Extension, or empty> |
+| \<Extension> | \<What a solution claiming it can do that the core alone cannot> | \<Functionality name> | \<role>, towards \<role>, in `<govstack:ra:identifier>` | \<Extension, or empty> |
 
 <Why each extension is not core, and which combinations buyers are expected to ask for.>
+
+<!-- Include the table below when a core functionality has a variation point; otherwise delete it. One row per variation point: what the choice is and how many options a software solution meets, its options by key, and those met by claiming an extension. At least that many options are met without an extension, so that the core stands alone. See the Specification Framework, chapter "Requirements", section "Options". -->
+
+| Functionality | Choice | Options | Met through an extension |
+|---|---|---|---|
+| \<Functionality name> | \<What is chosen>, at least \<min> | `<option-key>`, `<option-key>` | `<option-key>`: \<Extension>, or empty |
 
 <!-- Functionality map: functionalities inside the boundary, actors outside it, and how each actor reaches each functionality. Draw each extension as a group inside the boundary; without extensions, drop the groups. A functionality no actor reaches, directly or through another functionality, is probably an internal mechanism. -->
 
@@ -90,6 +92,21 @@ flowchart LR
 
 *Figure 1: functionality map of the <Building Block name> Building Block.*
 
+### How the core and extensions divide the capabilities
+
+<!--
+One row per capability declared in metadata.yml, with the same title, and one column per module: the core, then each extension. Each cell lists the functionalities of that module that realise the capability. The table follows from the realises field of every functionality file. If the specification has no extensions, keep only the Core column.
+
+Where a capability spans several modules, say below the table what a software solution that claims the extension provides beyond the core. Name the capabilities that only extensions provide; the Purpose must say so too.
+-->
+
+| Capability | Core | \<Extension> extension |
+|---|---|---|
+| \<Capability> | \<Functionality name>, \<Functionality name> | |
+| \<Capability> | \<Functionality name> | \<Functionality name> |
+
+<What a software solution that claims an extension adds to a capability the core also realises, if any.> <Which capabilities only an extension provides, if any.>
+
 ## Actors (optional)
 
 <!--
@@ -101,11 +118,12 @@ List every actor the Building Block interacts with: people, organisations, other
 - Use the role names of the Domain Reference Architecture where one exists
 - Every actor marked Outside reappears in "Not covered" in scope.md, with its owner
 - When an actor reaches the Building Block only through an extension, name the extension: "<Functionality name> (<Extension> extension)"
+- When an actor reaches the Building Block only through an option, name the option's key: "<Actor> (`<option-key>`)". The same applies to the interface table
 -->
 
 | Actor | Kind | Boundary | Reaches the Building Block through | Specified where |
 |---|---|---|---|---|
-| <Actor> | <Person \| Organisation \| System \| Building Block> | <Inside \| Outside> | <Functionality name> | <`govstack:...` \| external standard \| Not specified> |
+| \<Actor> | \<Person \| Organisation \| System \| Building Block> | \<Inside \| Outside> | \<Functionality name> | \<`govstack:...` \| external standard \| Not specified> |
 
 ## Interfaces (optional)
 
@@ -124,4 +142,4 @@ List every interface that crosses the boundary of the Building Block.
 
 | Interface | Counterpart | Direction | Functionality | Type | Contract defined in |
 |---|---|---|---|---|---|
-| <Interface name> | <Actor> | <Inbound \| Outbound \| both, described> | <Functionality name> | <Type> | <This specification, `resources/api/...` \| `govstack:...` \| external standard> |
+| \<Interface name> | \<Actor> | \<Inbound \| Outbound \| both, described> | \<Functionality name> | \<Type> | \<This specification, `resources/api/...` \| `govstack:...` \| external standard> |

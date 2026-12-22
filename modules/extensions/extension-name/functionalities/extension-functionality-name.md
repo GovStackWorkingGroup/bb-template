@@ -8,7 +8,7 @@ extension: extension-name # id of the extension, as declared in modules/extensio
 requirements:
   - id: # assigned when the requirement is ACCEPTED: the next free number, never reused. Empty while DRAFT or CANDIDATE
     status: DRAFT # [DRAFT, WITHDRAWN, CANDIDATE, ACCEPTED, PUBLISHED, DEPRECATED]
-    level: RECOMMENDED # [RECOMMENDED, REQUIRED]
+    level: RECOMMENDED # [RECOMMENDED, REQUIRED]. OPTION only for an option, under options
     observability: # [OBSERVABLE, AUDITABLE]
     mutability: # [IMMUTABLE, EXTENSIBLE, REPLACEABLE, INAPPLICABLE]
     interaction: # [SERVICE_API, CONSUMED_API, PROTOCOL, EVENT, USER_INTERFACE, DEVICE, FILE, INTERNAL]. Where the requirement is exercised: across which boundary, or at none
@@ -19,6 +19,7 @@ requirements:
       lines and even contain *markdown* _formatting_.
     api_operation_id: # operation in resources/api/. Required when interaction is SERVICE_API
     test: 
+  # If software solutions that claim the extension choose between options, add a variation point, as in modules/core/functionalities/functionality-name.md. It binds only software solutions that claim the extension
 ---
 
 <!-- Here goes the description and rendering of the functionality that goes into the technical sections. The front-matter title is the only top-level heading: sections use ##, and sub-sections, such as a component within the functionality, use ### -->

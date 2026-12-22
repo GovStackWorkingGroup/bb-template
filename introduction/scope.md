@@ -40,7 +40,7 @@ The <Building Block name> Building Block performs the <role> role in `<govstack:
 
 ## Covered
 
-<!-- One entry per functionality, with the same name as in technical_overview.md, and the aspect of it this document treats. Add the interfaces whose contract this document defines, if the list does not already make them obvious. Group the entries under the core and each extension; without extensions, drop the headings. An obligation towards a role that sits in an extension is covered, under that extension; only the counterpart's behaviour is not covered. -->
+<!-- One entry per functionality, with the same name as in technical_overview.md, and the aspect of it this document treats. Add the interfaces whose contract this document defines, if the list does not already make them obvious. Group the entries under the core and each extension; without extensions, drop the headings. When a functionality has a variation point, name its options and their keys, so that a reader sees what kinds of software solution conform: "<Functionality name>: <aspect>, for at least one of <Option> (`<option-key>`) or <Option> (`<option-key>`, through the <Extension> extension)". An obligation towards a role that sits in an extension is covered, under that extension; only the counterpart's behaviour is not covered. -->
 
 **Core**
 
@@ -66,7 +66,7 @@ Include an item only if a competent reader could plausibly have looked for it he
 
 | Excluded | Owned by |
 |---|---|
-| <Excluded item> | <`govstack:...` \| The adopting government \| ...> |
+| \<Excluded item> | \<`govstack:...` \| The adopting government \| ...> |
 
 ## Ownership
 
@@ -76,7 +76,7 @@ This specification is owned by the <Working Group name> (`<govstack:team:identif
 Checks before publication (purpose.md, scope.md and technical_overview.md together):
 
 - [ ] The Purpose names at least one capability, and the capabilities it names are those declared in metadata.yml, with the same titles
-- [ ] Every capability is realised by at least one functionality, and every functionality realises at least one capability. The Realises column matches the realises field of each file
+- [ ] Every capability is realised by at least one functionality, and every functionality realises at least one capability. The Realises column of each module's Functionalities table matches the realises field of each file
 - [ ] A capability realised only by extension functionalities is said to be so in the Purpose
 - [ ] The scope states what the Building Block is and where its boundary sits
 - [ ] The Market assessment says what was surveyed and why it led to the functionalities listed
