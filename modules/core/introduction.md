@@ -12,9 +12,9 @@ Replace every <placeholder> and delete every comment before publication. Do not 
 
 # Core
 
-<!-- What a solution that meets only the core can do, and why that is enough to make it an instance of the Building Block. A reader who knows what the core guarantees knows what every conformant solution guarantees. -->
+<!-- What every conformant solution can do, and why that makes it an instance of the Building Block. If the core needs at least one extension, say so and why, and link to the extensions. A reader who knows what the core guarantees knows what every conformant solution guarantees. -->
 
-The core is <what a solution that meets only the core can do>. <Why that is enough to make it an instance of the Building Block.>
+The core is <what every conformant solution can do>. <Why that makes it an instance of the Building Block.> <Whether it needs at least one extension, and why.>
 
 <!-- Name the products the core excludes, if a reader could expect them to conform: "A product that <does X but not Y> does not meet the core." -->
 

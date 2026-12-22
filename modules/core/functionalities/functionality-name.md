@@ -27,7 +27,7 @@ requirements:
     mutability: EXTENSIBLE # an extending specification can narrow the choice only when it is EXTENSIBLE
     statement: <The choice, and how many options a software solution meets, in a single sentence.>
     select:
-      min: 1 # how many options a software solution meets, from 1 to the number of options. In the core, at least this many options have no extension
+      min: 1 # how many options a software solution meets, from 1 to the number of options. In the core, every option may have an extension: a software solution then claims at least this many of them
     options: # at least two
       - id: # assigned when the option is ACCEPTED: the id of the variation point, a full stop and the option's own number, such as '30.1'. Never reused
         key: <option-key> # only when the option is named elsewhere, such as in a conformance declaration. Lowercase, unique across options and extensions, never changed once published
@@ -43,7 +43,7 @@ requirements:
         status: DRAFT
         level: OPTION
         observability: # [OBSERVABLE, AUDITABLE]
-        extension: # id of an extension, only when the option is met by claiming it. Then delete interaction, api_operation_id and test
+        extension: # id of an extension, only when the option is met by claiming it. Use one when the option brings requirements of its own, and write them in the extension. Then delete interaction, api_operation_id and test
         interaction: # optional
         statement: <What the software solution does when it meets this option, in a single sentence.>
         api_operation_id:

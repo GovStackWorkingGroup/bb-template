@@ -24,9 +24,13 @@ The <Building Block name> is assessed as a black box, through its interfaces. <W
 
 It is applicable to any software solution claiming conformance to `<govstack:spec:bb:identifier>`.
 
-<!-- If the specification has no extensions, delete the paragraph and list below. Otherwise list each extension, one per folder under modules/extensions/, with what it adds and the extensions it requires, as declared in its introduction.md. -->
+<!-- If the specification has no extensions, delete the paragraph and list below. Otherwise list each extension, one per folder under modules/extensions/, with what it adds and the extensions it requires, as declared in its introduction.md. If the core needs at least one extension, use the second paragraph below instead of the first, and link to each extension. See the Specification Framework, chapter "Functionalities and Extensions", section "Autonomous Building Blocks". -->
 
 A conformant solution meets the core of this document. It may also claim one or more of these extensions, and meets every requirement of each extension it claims:
+
+<!-- Or, when the core needs at least one extension: -->
+
+A conformant solution meets the core of this document, and claims at least one of the extensions below. They are extensions, and not part of the core, because <reason>. It meets every requirement of each extension it claims:
 
 - <Extension>: <what it adds>. <Requires <Extension>, if any.>
 
@@ -83,7 +87,7 @@ Checks before publication (purpose.md, scope.md and technical_overview.md togeth
 - [ ] Every functionality in the Technical Overview has a file in a functionalities/ folder under modules/, with the same name
 - [ ] The Conformance column of every functionality matches the conformance and extension fields of its file and the folder it sits in, and the extensions listed are the folders under modules/extensions/
 - [ ] The core and every extension have an introduction.md, consistent with what the Technical Overview says about them
-- [ ] A solution that meets only the core is a useful instance of the Building Block, and the Technical Overview says why
+- [ ] The Technical Overview says what the core provides. If the core needs at least one extension, the Technical Overview or the scope says so and why, with links to the extensions
 - [ ] Every extension has at least one REQUIRED requirement, and appears in the conformance statement and in "Covered"
 - [ ] When the actor and interface tables are present, every actor in the functionality map appears in the actor table, and every arrow crossing the boundary appears in the interface table
 - [ ] When the interface table is present, every interface is realised by at least one requirement, whose interaction field, if filled in, matches the interface type, and every requirement with an interaction other than INTERNAL realises a listed interface

@@ -44,16 +44,17 @@ If the specification has no extensions, replace this section with one sentence: 
 
 Otherwise, this section summarises the modules for readers of the overview. Each module also opens with its own introduction.md, in modules/core/ and modules/extensions/<id>/; keep the two consistent.
 
-- Explain the core first, and why it stands alone: what a solution that meets only the core can do, and why that makes it an instance of the Building Block
+- Explain the core first: what every conformant solution can do, and whether the core is enough to conform or needs at least one extension
+- When the core needs at least one extension, explain why what those extensions hold is not in the core, although a reader may see it as a natural part of the Building Block, and link to each of them
 - One row per folder under modules/extensions/, with the title declared in its introduction.md. Adds, Role served and Requires repeat its description, role and requires
 - Adds: what a solution claiming the extension can do that the core alone cannot. Write it for a buyer deciding whether to require it
 - Role served: the role the Building Block performs through the extension, and the Domain Reference Architecture that describes it. Leave empty if none
 - Requires: other extensions a solution must also claim
-- Explain why each extension is not core: some conformant products legitimately lack it, it is an obligation towards a domain role not every deployment has, or it depends on infrastructure not every deployment has
+- Explain why each extension is not core: some conformant products legitimately lack it, it is an obligation towards a domain role not every deployment has, it depends on infrastructure not every deployment has, or it follows from a choice and brings requirements of its own
 - Say which combinations you expect buyers to ask for
 -->
 
-The core is <what a solution that meets only the core can do, and why that is enough to make it an instance of the Building Block>.
+The core is <what every conformant solution can do, and why that makes it an instance of the Building Block>. <Whether the core is enough to conform, or needs at least one extension, and why.>
 
 | Extension | Adds | Functionalities | Role served | Requires |
 |---|---|---|---|---|
@@ -61,7 +62,7 @@ The core is <what a solution that meets only the core can do, and why that is en
 
 <Why each extension is not core, and which combinations buyers are expected to ask for.>
 
-<!-- Include the table below when a core functionality has a variation point; otherwise delete it. One row per variation point: what the choice is and how many options a software solution meets, its options by key, and those met by claiming an extension. At least that many options are met without an extension, so that the core stands alone. See the Specification Framework, chapter "Requirements", section "Options". -->
+<!-- Include the table below when a core functionality has a variation point; otherwise delete it. One row per variation point: what the choice is and how many options a software solution meets, its options by key, and those met by claiming an extension. An option that brings requirements of its own is met by claiming an extension, and every option may be. See the Specification Framework, chapter "Requirements", section "Options". -->
 
 | Functionality | Choice | Options | Met through an extension |
 |---|---|---|---|
