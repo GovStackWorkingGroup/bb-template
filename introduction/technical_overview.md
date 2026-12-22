@@ -128,12 +128,12 @@ List every actor the Building Block interacts with: people, organisations, other
 ## Interfaces (optional)
 
 <!--
-Include this section when a reader needs one place that lists every exchange crossing the boundary of the Building Block. Each requirement already records its interaction type, so this table summarises the requirements; it is not a second source of truth. Otherwise delete it.
+Include this section when a reader needs one place that lists every exchange crossing the boundary of the Building Block. This table summarises the requirements; it is not a second source of truth. Where a requirement carries the optional interaction field, the table agrees with it. Otherwise delete it.
 
 List every interface that crosses the boundary of the Building Block.
 
 - Type: Service API, Consumed API, Protocol, Event, User interface, Device or File
-- Every interface listed is realised by at least one requirement whose interaction field matches its type (SERVICE_API, CONSUMED_API, PROTOCOL, EVENT, USER_INTERFACE, DEVICE, FILE), and every requirement that is not INTERNAL realises an interface listed here
+- Every interface listed is realised by at least one requirement. If the requirement carries the optional interaction field, it matches the type (SERVICE_API, CONSUMED_API, PROTOCOL, EVENT, USER_INTERFACE, DEVICE, FILE). Every requirement with an interaction other than INTERNAL realises an interface listed here
 - Do not list interfaces inherited from the cross-functional requirements (logging, monitoring, deployment), unless this Building Block adds to the inherited contract
 - Record the logical counterpart, not the Information Mediator, unless the Building Block depends on a mediation feature specifically
 - Name the contract, not the technology

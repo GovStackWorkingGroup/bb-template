@@ -86,7 +86,7 @@ Checks before publication (purpose.md, scope.md and technical_overview.md togeth
 - [ ] A solution that meets only the core is a useful instance of the Building Block, and the Technical Overview says why
 - [ ] Every extension has at least one REQUIRED requirement, and appears in the conformance statement and in "Covered"
 - [ ] When the actor and interface tables are present, every actor in the functionality map appears in the actor table, and every arrow crossing the boundary appears in the interface table
-- [ ] When the interface table is present, every interface is realised by at least one requirement whose interaction field matches the interface type, and every requirement that is not INTERNAL realises a listed interface
+- [ ] When the interface table is present, every interface is realised by at least one requirement, whose interaction field, if filled in, matches the interface type, and every requirement with an interaction other than INTERNAL realises a listed interface
 - [ ] Every actor outside the boundary, and every functionality placed elsewhere, appears in "Not covered" with an owner
 - [ ] None of the three files contains a requirement, a product name or a vendor name
 -->

@@ -9,10 +9,10 @@ requirements:
   - id: # assigned when the requirement is ACCEPTED: the next free number, never reused. Empty while DRAFT or CANDIDATE
     status: DRAFT # [DRAFT, WITHDRAWN, CANDIDATE, ACCEPTED, PUBLISHED, DEPRECATED]
     level: RECOMMENDED # [RECOMMENDED, REQUIRED]. OPTION only for an option, under options
-    observability: # [OBSERVABLE, AUDITABLE]
+    observability: # [OBSERVABLE, AUDITABLE]. OBSERVABLE when left empty. For AUDITABLE, list in documentation the evidence a vendor produces
     mutability: # [IMMUTABLE, EXTENSIBLE, REPLACEABLE, INAPPLICABLE]
-    interaction: # [SERVICE_API, CONSUMED_API, PROTOCOL, EVENT, USER_INTERFACE, DEVICE, FILE, INTERNAL]. Where the requirement is exercised: across which boundary, or at none
-    contract: # where the contract is defined, when it is defined elsewhere. Required for CONSUMED_API, PROTOCOL, DEVICE and FILE when not defined in this specification
+    interaction: # optional: fill it in when it is known and useful, for example to write test cases. Leave it empty rather than guess. [SERVICE_API, CONSUMED_API, PROTOCOL, EVENT, USER_INTERFACE, DEVICE, FILE, INTERNAL]. Where the requirement is exercised: across which boundary, or at none
+    contract: # where the contract is defined, when it is defined elsewhere. With interaction CONSUMED_API, PROTOCOL, DEVICE or FILE, required when not defined in this specification
     statement: <The requirement statement is a single sentence that describes the requirement in a clear and concise manner.>
     documentation: >
       This is the text description of the requirement and can span multiple
@@ -34,7 +34,7 @@ requirements:
         status: DRAFT # its own, as for a requirement. Only PUBLISHED options count towards min
         level: OPTION
         observability: # [OBSERVABLE, AUDITABLE]
-        interaction: # as above
+        interaction: # optional, as above
         statement: <What the software solution does when it meets this option, in a single sentence.>
         api_operation_id:
         test:
@@ -44,7 +44,7 @@ requirements:
         level: OPTION
         observability: # [OBSERVABLE, AUDITABLE]
         extension: # id of an extension, only when the option is met by claiming it. Then delete interaction, api_operation_id and test
-        interaction:
+        interaction: # optional
         statement: <What the software solution does when it meets this option, in a single sentence.>
         api_operation_id:
         test:
