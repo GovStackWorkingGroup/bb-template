@@ -40,7 +40,7 @@ The <Building Block name> Building Block performs the <role> role in `<govstack:
 
 ## Covered
 
-<!-- One entry per functionality, with the same name as in technical_overview.md, and the aspect of it this document treats. Add the interfaces whose contract this document defines, if the list does not already make them obvious. Group the entries under the core and each extension; without extensions, drop the headings. An obligation towards a role that sits in an extension is covered, under that extension; only the counterpart's behaviour is not covered. -->
+<!-- One entry per functionality, with the same name as in technical_overview.md, and the aspect of it this document treats. Add the interfaces whose contract this document defines, if the list does not already make them obvious. Group the entries under the core and each extension; without extensions, drop the headings. When a functionality has a variation point, name its options and their keys, so that a reader sees what kinds of software solution conform: "<Functionality name>: <aspect>, for at least one of <Option> (`<option-key>`) or <Option> (`<option-key>`, through the <Extension> extension)". An obligation towards a role that sits in an extension is covered, under that extension; only the counterpart's behaviour is not covered. -->
 
 **Core**
 

@@ -61,6 +61,12 @@ The core is <what a solution that meets only the core can do, and why that is en
 
 <Why each extension is not core, and which combinations buyers are expected to ask for.>
 
+<!-- Include the table below when a core functionality has a variation point; otherwise delete it. One row per variation point: what the choice is and how many options a software solution meets, its options by key, and those met by claiming an extension. At least that many options are met without an extension, so that the core stands alone. See the Specification Framework, chapter "Requirements", section "Options". -->
+
+| Functionality | Choice | Options | Met through an extension |
+|---|---|---|---|
+| <Functionality name> | <What is chosen>, at least <min> | `<option-key>`, `<option-key>` | `<option-key>`: <Extension>, or empty |
+
 <!-- Functionality map: functionalities inside the boundary, actors outside it, and how each actor reaches each functionality. Draw each extension as a group inside the boundary; without extensions, drop the groups. A functionality no actor reaches, directly or through another functionality, is probably an internal mechanism. -->
 
 ```mermaid
@@ -112,6 +118,7 @@ List every actor the Building Block interacts with: people, organisations, other
 - Use the role names of the Domain Reference Architecture where one exists
 - Every actor marked Outside reappears in "Not covered" in scope.md, with its owner
 - When an actor reaches the Building Block only through an extension, name the extension: "<Functionality name> (<Extension> extension)"
+- When an actor reaches the Building Block only through an option, name the option's key: "<Actor> (`<option-key>`)". The same applies to the interface table
 -->
 
 | Actor | Kind | Boundary | Reaches the Building Block through | Specified where |
