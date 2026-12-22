@@ -36,8 +36,8 @@ Replace every <placeholder> and delete every comment before publication. Do not 
 
 ## Functionalities
 
-<!-- One row per file in functionalities/, with the same title and the description field of the file. -->
+<!-- One row per file in functionalities/, in the order of toc.yml, with the same title and the description field of the file. Realises names the capabilities the functionality realises, by title, and matches the realises field of the file. -->
 
-| Functionality | Description |
-|---|---|
-| [<Functionality name>](functionalities/extension-functionality-name.md) | <One sentence> |
+| Functionality | Realises | Description |
+|---|---|---|
+| [<Functionality name>](functionalities/extension-functionality-name.md) | <Capability>, <Capability> | <One sentence> |

@@ -76,7 +76,7 @@ This specification is owned by the <Working Group name> (`<govstack:team:identif
 Checks before publication (purpose.md, scope.md and technical_overview.md together):
 
 - [ ] The Purpose names at least one capability, and the capabilities it names are those declared in metadata.yml, with the same titles
-- [ ] Every capability is realised by at least one functionality, and every functionality realises at least one capability. The Realises column matches the realises field of each file
+- [ ] Every capability is realised by at least one functionality, and every functionality realises at least one capability. The Realises column of each module's Functionalities table matches the realises field of each file
 - [ ] A capability realised only by extension functionalities is said to be so in the Purpose
 - [ ] The scope states what the Building Block is and where its boundary sits
 - [ ] The Market assessment says what was surveyed and why it led to the functionalities listed
