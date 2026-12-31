@@ -8,7 +8,7 @@ urn: govstack:spec:<type>:<name>
 owner_group: govstack:team:editorial-committee
 # Capabilities: the outcomes the Building Block makes possible, named in
 # introduction/purpose.md. Each functionality file under modules/ lists the ids it realises.
-# See the Specification Framework, chapter "Functionalities and Extensions", section "Capabilities".
+# See the Specification Framework, "Modules and Functionalities", "Capabilities".
 capabilities:
   - id: <capability-id> # unique in this specification, never reused
     title: <Capability name> # a noun phrase, as in the Purpose

@@ -3,7 +3,7 @@ title: Purpose
 ---
 
 <!--
-How to fill this file: see the Specification Framework, chapter "Introductory Chapters" (chapters/introductory_chapters.md), section "Purpose". A complete worked example is in resources/examples/wallet/introduction/purpose.md of the same repository.
+How to fill this file: see the Specification Framework, "Purpose, Scope and Technical Overview", "Purpose". A complete worked example is in resources/examples/wallet/introduction/purpose.md of the same repository.
 
 The Purpose is the first presentation of the specification, written for a general audience such as decision-makers and buyers. A reader who finishes it should know whether the Building Block addresses their need. Its content comes from the Working Group's preparatory work (resources/preparatory_work.md in the Specification Framework).
 

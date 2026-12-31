@@ -1,6 +1,6 @@
 # Compiles this publication with the central GovStack compiler.
 # On a pull request it only checks. On a published release it checks, renders the book and
-# writes to GovStack Records. See the GovStack Process, chapter Compiling Publications.
+# writes to the GovStack Index. See the Specification Framework, Repository and Compilation.
 name: Compile
 on:
   pull_request:
