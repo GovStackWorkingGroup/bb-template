@@ -80,4 +80,4 @@ When every software solution must do something but may choose how, write a varia
 
 ## Compiling
 
-`.github/workflows/compile.yml` runs the GovStack compiler on every pull request and on every published release. On a pull request it only checks; on a release it also renders the book and records the release. See *Compiling Publications* in the GovStack Process.
+`.github/workflows/compile.yml` runs the GovStack compiler on every pull request and on every published release. On a pull request it only checks; on a release it also renders the book and records the release. See *Compiling Publications* in the Specification Framework.
