@@ -19,7 +19,7 @@ requirements:
       lines and even contain *markdown* _formatting_.
     api_operation_id: # operation in resources/api/. Required when interaction is SERVICE_API
     test: 
-  # A variation point: a requirement a software solution meets by meeting at least select.min of its options. It has no interaction, api_operation_id or test. Delete it if the functionality offers no choice. See the Specification Framework, chapter "Requirements", section "Options"
+  # A variation point: a requirement a software solution meets by meeting at least select.min of its options. It has no interaction, api_operation_id or test. Delete it if the functionality offers no choice. See the Specification Framework, "Requirements", "Options"
   - id: # as above
     status: DRAFT
     level: REQUIRED # [RECOMMENDED, REQUIRED]

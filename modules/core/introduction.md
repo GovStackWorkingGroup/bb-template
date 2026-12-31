@@ -3,7 +3,7 @@ title: Core
 ---
 
 <!--
-How to fill this file: see the Specification Framework, chapter "Functionalities and Extensions", sections "Core and extension functionalities" and "The core".
+How to fill this file: see the Specification Framework, "Modules and Functionalities", "Core and extension functionalities" and "The core".
 
 This page opens the core of the specification, for a reader of the requirements. Every file in functionalities/ next to it has conformance: CORE. The "Core and extensions" section of introduction/technical_overview.md summarises this page; keep the two consistent.
 

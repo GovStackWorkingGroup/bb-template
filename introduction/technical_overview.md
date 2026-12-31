@@ -3,7 +3,7 @@ title: Technical Overview
 ---
 
 <!--
-How to fill this file: see the Specification Framework, chapter "Introductory Chapters" (chapters/introductory_chapters.md), section "Technical Overview". A complete worked example is in resources/examples/wallet/introduction/technical_overview.md of the same repository.
+How to fill this file: see the Specification Framework, "Purpose, Scope and Technical Overview", "Technical Overview". A complete worked example is in resources/examples/wallet/introduction/technical_overview.md of the same repository.
 
 The Technical Overview is written for teams that build, implement or assess a solution. It identifies what a conformant solution is, before the requirements say what it must do. Market assessment and Functionalities are required; Actors and Interfaces are optional. When the optional sections are present, the diagrams and tables must agree: every actor in the functionality map appears in the actor table, and every arrow crossing the boundary appears in the interface table.
 
@@ -30,7 +30,7 @@ It examined <standards and protocols>, which <what each contributed>.
 
 ## Functionalities
 
-<!-- One row per functionality. Each has its own file in the functionalities/ folder of its module under modules/, and the name here matches that file's title exactly. The capabilities each functionality realises are in the introduction of its module, and in "How the core and extensions divide the capabilities" below. Description repeats the description field of the file. Conformance is "Core", or "<Extension> extension", and matches the conformance and extension fields of the file and the folder it sits in. See the Specification Framework, chapter "Functionalities and Extensions". -->
+<!-- One row per functionality. Each has its own file in the functionalities/ folder of its module under modules/, and the name here matches that file's title exactly. The capabilities each functionality realises are in the introduction of its module, and in "How the core and extensions divide the capabilities" below. Description repeats the description field of the file. Conformance is "Core", or "<Extension> extension", and matches the conformance and extension fields of the file and the folder it sits in. See the Specification Framework, "Modules and Functionalities", "Functionalities". -->
 
 | Functionality | Conformance | Description | Requirements |
 |---|---|---|---|
@@ -62,7 +62,7 @@ The core is <what every conformant solution can do, and why that makes it an ins
 
 <Why each extension is not core, and which combinations buyers are expected to ask for.>
 
-<!-- Include the table below when a core functionality has a variation point; otherwise delete it. One row per variation point: what the choice is and how many options a software solution meets, its options by key, and those met by claiming an extension. An option that brings requirements of its own is met by claiming an extension, and every option may be. See the Specification Framework, chapter "Requirements", section "Options". -->
+<!-- Include the table below when a core functionality has a variation point; otherwise delete it. One row per variation point: what the choice is and how many options a software solution meets, its options by key, and those met by claiming an extension. An option that brings requirements of its own is met by claiming an extension, and every option may be. See the Specification Framework, "Requirements", "Options". -->
 
 | Functionality | Choice | Options | Met through an extension |
 |---|---|---|---|

@@ -52,7 +52,7 @@ The rules this template follows are set in two publications:
 1. **Fill in `metadata.yml`:** the name, the publication identifier, the owner group and the version, and the capabilities named in `introduction/purpose.md`.
 2. **Write the introduction:** `purpose.md`, `scope.md` and `technical_overview.md`. Each file explains in comments what goes in it.
 3. **Write one functionality file per functionality** in the `functionalities/` folder of its module. Each file carries its requirements in its front matter, and its description, workflows and data structures in its body.
-4. **Sort the functionalities into the core and extensions.** The core is what every conformant solution meets; an extension is a set of functionalities a solution may claim in addition to the core. See *Functionalities and Extensions* in the Specification Framework.
+4. **Sort the functionalities into the core and extensions.** The core is what every conformant solution meets; an extension is a set of functionalities a solution may claim in addition to the core. See *Modules and Functionalities*, *Deciding the core and the extensions* in the Specification Framework.
 5. **List every page in `toc.yml`,** with the core first under `modules`, then each extension, each opening with its `introduction.md`.
 
 ## The core and extensions
@@ -76,8 +76,8 @@ To use the example extension, rename `extension-name` to the id of your extensio
 
 ## Options
 
-When every software solution must do something but may choose how, write a variation point: a requirement with `select.min` and at least two `options`, each of level `OPTION`. `modules/core/functionalities/functionality-name.md` shows one; delete it if the functionality offers no choice. An option can also be met by claiming an extension, as long as at least `min` options of a core variation point need none. See *Options* in the chapter *Requirements* of the Specification Framework.
+When every software solution must do something but may choose how, write a variation point: a requirement with `select.min` and at least two `options`, each of level `OPTION`. `modules/core/functionalities/functionality-name.md` shows one; delete it if the functionality offers no choice. An option can also be met by claiming an extension, as long as at least `min` options of a core variation point need none. See *Requirements*, *Options* of the Specification Framework.
 
 ## Compiling
 
-`.github/workflows/compile.yml` runs the GovStack compiler on every pull request and on every published release. On a pull request it only checks; on a release it also renders the book and records the release. See *Compiling Publications* in the Specification Framework.
+`.github/workflows/compile.yml` runs the GovStack compiler on every pull request and on every published release. On a pull request it only checks; on a release it also renders the book and records the release. See *Repository and Compilation*, *Compilation and Release* in the Specification Framework.

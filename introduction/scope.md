@@ -3,7 +3,7 @@ title: Scope
 ---
 
 <!--
-How to fill this file: see the Specification Framework, chapter "Introductory Chapters" (chapters/introductory_chapters.md), section "Scope". A complete worked example is in resources/examples/wallet/introduction/scope.md of the same repository.
+How to fill this file: see the Specification Framework, "Purpose, Scope and Technical Overview", "Scope". A complete worked example is in resources/examples/wallet/introduction/scope.md of the same repository.
 
 The scope is read after purpose.md and before technical_overview.md, but written last: almost every statement here is derived from one of the other two. The Specification Framework's preparatory work guide (resources/preparatory_work.md, "Reading order and writing order") shows which section becomes which part of this file. When purpose.md or technical_overview.md changes, review this file against it.
 
@@ -24,7 +24,7 @@ The <Building Block name> is assessed as a black box, through its interfaces. <W
 
 It is applicable to any software solution claiming conformance to `<govstack:spec:bb:identifier>`.
 
-<!-- If the specification has no extensions, delete the paragraph and list below. Otherwise list each extension, one per folder under modules/extensions/, with what it adds and the extensions it requires, as declared in its introduction.md. If the core needs at least one extension, use the second paragraph below instead of the first, and link to each extension. See the Specification Framework, chapter "Functionalities and Extensions", section "Autonomous Building Blocks". -->
+<!-- If the specification has no extensions, delete the paragraph and list below. Otherwise list each extension, one per folder under modules/extensions/, with what it adds and the extensions it requires, as declared in its introduction.md. If the core needs at least one extension, use the second paragraph below instead of the first, and link to each extension. See the Specification Framework, "Modules and Functionalities", "Autonomous Building Blocks". -->
 
 A conformant solution meets the core of this document. It may also claim one or more of these extensions, and meets every requirement of each extension it claims:
 

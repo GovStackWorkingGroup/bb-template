@@ -9,9 +9,9 @@ requires: [] # ids of other extensions a solution must also claim: the names of 
 ---
 
 <!--
-How to fill this file: see the Specification Framework, chapter "Functionalities and Extensions", section "Extensions".
+How to fill this file: see the Specification Framework, "Modules and Functionalities", "Extensions".
 
-The front matter declares the extension. Its id is written in kebab-case, unique in the specification and never reused, and this folder carries the same name: rename both from extension-name, or the specification fails to compile. The status follows the lifecycle of a requirement (ARCH-ADR-5), see the Specification Framework, chapter "Functionalities and Extensions", section "Status of an extension". The core has no id and no status. Every file in functionalities/ next to this one has conformance: EXTENSION and extension: <this folder's name>, or the specification fails to compile.
+The front matter declares the extension. Its id is written in kebab-case, unique in the specification and never reused, and this folder carries the same name: rename both from extension-name, or the specification fails to compile. The status follows the lifecycle of a requirement (ARCH-ADR-5), see the Specification Framework, "Modules and Functionalities", "Status of an extension". The core has no id and no status. Every file in functionalities/ next to this one has conformance: EXTENSION and extension: <this folder's name>, or the specification fails to compile.
 
 If the specification has no extensions, delete modules/extensions/ and its entries in toc.yml.
 
